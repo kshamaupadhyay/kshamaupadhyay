@@ -25,7 +25,7 @@ name:        Kshama Upadhyay
 role:        Data Analyst | Python, SQL, data pipelines & quantitative modeling
 location:    Boston, MA
 education:
-  - MPS, Analytics (Applied Machine Intelligence), Northeastern University (GPA 3.5)
+  - MPS, Analytics (Applied Machine Intelligence), Northeastern University
   - B.Com, Business, Finance & Economics, Mithibai College, Mumbai
 experience:  Business & Data Analyst @ FinEdge Analytics (financial analytics firm)
 recent:      Hospital Quality API (1,576 req/s) · Spark healthcare pipeline · bond risk engine
@@ -98,7 +98,7 @@ superpower:  Catching discrepancies before they reach an output
 | 🏥 [**Hospital Quality Benchmarking**](https://github.com/kshamaupadhyay/hospital-quality-benchmarking) | CMS data on 5,419 hospitals in a DuckDB star schema with **15 validation checks**; 55 Massachusetts hospitals vs. 3,107 US peers on readmission, mortality and safety | SQL · Python · DuckDB |
 | 📉 [**Pricing, Cost & Vendor Margin Analysis**](https://github.com/kshamaupadhyay/Pricing) | Gross profit bridge showing **13% revenue growth hid a 2.3-point margin decline**, 85% driven by 2 of 8 vendors | Snowflake SQL · pandas · Power BI |
 | ✈️ [**Airline Merger Fare Impact Study**](https://github.com/kshamaupadhyay/airline-merger-analysis) | 4,006 routes × 24 quarters of DOT data; difference-in-differences and event study find **+4.6% fares** after integration | Python · pandas · SciPy |
-| 🎯 [**Sales Funnel & Lead Scoring: Set2Close**](https://github.com/kshamaupadhyay/ai-sales-funnel-optimization) | Master's capstone with a real client: funnel, speed-to-stage and cohort analysis showing churn after the sale was the core problem | SQL · Python · Power BI · Tableau |
+| 🎯 [**Sales Funnel & Cohort Analysis: Set2Close**](https://github.com/kshamaupadhyay/ai-sales-funnel-optimization) | Master's capstone with a real client: funnel, speed-to-stage and cohort analysis showing churn after the sale was the core problem | SQL · Python · Power BI · Tableau |
 | 🔮 [**Customer Churn Prediction Microservice**](https://github.com/kshamaupadhyay/churn_microservice) | Trained model behind a validated REST API returning real-time churn risk (ROC AUC 0.85) | Python · FastAPI · scikit-learn |
 
 ### Quantitative & financial modeling
@@ -112,11 +112,6 @@ superpower:  Catching discrepancies before they reach an output
 ---
 
 ## 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kshamaupadhyay&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshamaupadhyay&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kshamaupadhyay&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
