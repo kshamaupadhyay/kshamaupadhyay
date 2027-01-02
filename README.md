@@ -22,7 +22,7 @@
 
 ```yaml
 name:        Kshama Upadhyay
-role:        Data Analyst | Python, SQL, data pipelines & quantitative modeling
+role:        Data Analyst & Software Engineer | Python, SQL, REST APIs, data pipelines
 location:    Boston, MA
 education:
   - MPS, Analytics (Applied Machine Intelligence), Northeastern University
